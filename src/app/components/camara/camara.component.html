@@ -1,0 +1,11 @@
+<ion-card>
+  <ion-card-header>
+    <ion-card-title>Cámara</ion-card-title>
+  </ion-card-header>
+  <ion-card-content>
+    <ion-button expand="full" (click)="tomarFoto()">Tomar Foto</ion-button>
+    <div *ngIf="foto" style="margin-top: 10px;">
+      <img [src]="foto" style="width: 100%; border-radius: 8px;" />
+    </div>
+  </ion-card-content>
+</ion-card>

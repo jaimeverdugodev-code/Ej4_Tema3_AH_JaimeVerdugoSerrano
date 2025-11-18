@@ -1,0 +1,17 @@
+<ion-app>
+  <ion-header>
+    <ion-toolbar>
+      <ion-title>Mi App Sensores</ion-title>
+    </ion-toolbar>
+  </ion-header>
+
+  <ion-content class="ion-padding">
+    <app-gps (locationChange)="onLocationChange($event)"></app-gps>
+    <app-sensores (luminosityLow)="onLuminosityLow()"></app-sensores>
+    <app-camara></app-camara>
+
+    <div *ngIf="eurekaText" style="margin-top: 20px; font-size: 1.5em; color: green;">
+      {{ eurekaText }}
+    </div>
+  </ion-content>
+</ion-app>

@@ -1,0 +1,7 @@
+{
+  "name": "Ej4_Tema3_AH_JaimeVerdugoSerrano",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
